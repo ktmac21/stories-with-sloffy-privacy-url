@@ -56,7 +56,7 @@
 
 <header>
   <h1>Stories with Sloffy Privacy Policy</h1>
-  <p class="meta">Last updated: November 2, 2026</p>
+  <p class="meta">Last updated: December 14, 2026</p>
 </header>
 
 <p class="lede">
@@ -70,7 +70,8 @@
   us about each child so their stories can feature them, and the stories themselves. We use AI
   services to write and illustrate stories. We show no advertising, we use no analytics or tracking
   SDKs, and we do not sell personal information or share it for advertising. Children never type
-  information into the app: a parent enters everything about them.</p>
+  information into the app: a parent enters everything about them. A family can try one story
+  before making an account; if they don't make one, we delete everything from it after 7 days.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -94,9 +95,20 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>Parent's email address and password</strong></td>
+      <td><strong>Parent's email address and password</strong>, or, if you sign in with Apple,
+      the identifier and email address Apple gives us (which may be a private relay address Apple
+      creates for you)</td>
       <td>To create and secure the account. Passwords are stored only as salted hashes by our
-      authentication provider — we never see them.</td>
+      authentication provider — we never see them. With Apple, we never see your Apple password, and
+      we don't ask Apple for your name.</td>
+    </tr>
+    <tr>
+      <td><strong>A first story without an account:</strong> an account identifier with no email
+      address, and the time a parent agreed to this policy before starting</td>
+      <td>So a family can try the app before signing up. A parent passes a grown-up check and
+      agrees before anything about a child is asked. The profile and story are stored the same way
+      as an account's. Making an account keeps them; otherwise we delete them after 7 days (see
+      <a href="#retention">How long we keep it</a>).</td>
     </tr>
     <tr>
       <td><strong>Child profile details:</strong> first name or nickname, age, whether
@@ -159,7 +171,7 @@
     profiles, and saved stories all live here.</td></tr>
     <tr><td>Anthropic</td><td>Writes the story text. The request includes your child's first name,
     the pronouns to use for them (he, she or they, from the boy, girl or neither answer), their pets,
-    their interests and the story topic.</td></tr>
+    one of their interests (a different one each time) and the story topic.</td></tr>
     <tr><td>fal.ai and OpenAI</td><td>Draw the illustrations: fal.ai runs each request on OpenAI's
     image model. The request includes the text of each story page (which includes your child's
     name), the names and kinds of their pets and of the story's other characters, the age, boy,
@@ -174,6 +186,10 @@
     codes, the notice when your password is changed, and the warning before an inactive account is
     deleted. It receives the parent's email address and the email itself.</td></tr>
     <tr><td>RevenueCat</td><td>Tracks which subscription an account holds.</td></tr>
+    <tr><td>Apple (Sign in with Apple)</td><td>Lets you sign in with your Apple account if you
+    choose to. Apple confirms who you are and gives us an identifier and an email address. When you
+    delete your account in the app and confirm it with Apple, we also ask Apple to end the app's
+    access to your Apple sign-in. You can also end it yourself in your Apple account settings.</td></tr>
     <tr><td>Apple App Store / Google Play</td><td>Take the payment and manage billing. We receive
     only the resulting subscription status.</td></tr>
   </tbody>
@@ -191,8 +207,10 @@
   Protection Act (COPPA). It is designed for a grown-up to set up and a child to enjoy.
 </p>
 <ul>
-  <li><strong>Parents enter everything.</strong> A parent creates the account and enters each
-  child's details. Every place in the app where information can be typed is either part of the
+  <li><strong>Parents enter everything.</strong> A parent creates the account, or starts a first
+  story without one, and enters each child's details. Before a first story without an account, a
+  parent passes a grown-up check, is told what will be collected, what it is for and that it goes to
+  the AI services listed above, and agrees as the parent. Every place in the app where information can be typed is either part of the
   parent's sign-up or sits behind a grown-up check, as do purchases, account settings and links that
   leave the app. Children are never asked to provide information themselves.</li>
   <li><strong>What is collected while a child uses the app</strong> is limited to the technical
@@ -245,9 +263,17 @@
   or have deleted: removed within 30 days.</li>
   <li><strong>Narration audio:</strong> removed within 90 days of being made, whether or not the
   story is kept. It is made again if needed.</li>
+  <li><strong>A first story without an account:</strong> if no account is made, the profile, the
+  story, and its illustrations and narration that we hold are deleted 7 days after it was started,
+  in the nightly clean-up that follows. You can delete them sooner: on the screen for keeping the
+  story, choose "Delete what we've saved". Making an account keeps them, and they are then treated
+  like any account's.</li>
   <li><strong>Narration and pictures on your device:</strong> the app keeps copies of narration it
   has played and pictures it has shown, so they don't have to be fetched again. They are removed
   when you sign out or delete your account, or earlier if the app or your device clears them.</li>
+  <li><strong>A note on your device that its free story without an account has been used:</strong>
+  kept in the device's secure storage, which can outlast deleting the app, so it isn't offered
+  twice. It says only that, and nothing about who.</li>
   <li><strong>Daily request counts:</strong> removed after 7 days.</li>
   <li><strong>A story while it is being delivered:</strong> kept for 15 minutes after it is
   written, so that if the connection drops the app can collect it again without being charged a
@@ -266,9 +292,10 @@
   requests, and deletes its copy of each illustration within an hour.</li>
   <li><strong>ElevenLabs</strong> keeps the narration it makes, and the page text it was made from
   (which includes your child's name), in our account's history until it is deleted. We do not
-  currently delete it automatically, so deleting a profile or your account does not remove it.</li>
-  <li><strong>Free stories already used:</strong> when an account that used any of its free stories
-  is deleted, we keep a record so that signing up again with the same email address doesn't give
+  currently delete it automatically, so deleting a profile or your account, or the 7-day deletion of
+  a first story without an account, does not remove it.</li>
+  <li><strong>Free stories already used:</strong> when an account with an email address that used
+  any of its free stories is deleted, we keep a record so that signing up again with the same email address doesn't give
   those stories again. The record holds only how many free stories were used and a scrambled form
   of the email address (a keyed one-way code) that cannot be turned back into the address. It is
   kept for as long as the app offers free stories.</li>
